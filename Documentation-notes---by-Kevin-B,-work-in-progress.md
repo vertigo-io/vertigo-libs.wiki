@@ -5,8 +5,8 @@ Liste des points "mystérieux" d'Orchestra qu'il me faut comprendre et plus tard
   Détail : Key (pro_id)=(0) is not present in table "o_process".`
 
 * Signification des états du scheduler?
-Waiting 
-Reserved
+** Waiting 
+** Reserved
 Triffered
 Misfired
 Canceled
