@@ -27,4 +27,4 @@ Waiting, Triggered, Misfired, Rescued. L'état Reserved est utilisé dans une t�
 * Pending
 
 A noter que dans le code java, on n'a que 7 état d'exécution : Waiting, Submitted, Running, Done, Error, Aborted, Pending.
-Manque : Reserved, Canceled
+Manque : Reserved (utilisé dans ksp) et Canceled
