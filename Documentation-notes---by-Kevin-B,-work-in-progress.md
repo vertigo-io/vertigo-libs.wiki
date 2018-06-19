@@ -65,7 +65,7 @@ Manque : Reserved (utilisé dans ksp) et Canceled
 | 1021 | 2018-06-19 14:02:30 | 2018-06-19 14:02:50 | 1000 | DONE
 | 1002 | 2018-06-19 14:02:51 | NULL | 1000 | RUNNING
 
-**Dans la table o_activity_workspace, qu'est-ce que veut dire le booléen "is in/ is out"? Sur un même process, une exécution celui-ci est in, et le reste out**
+**Dans la table o_activity_workspace, qu'est-ce que veut dire le booléen "is in/ is out"? Sur un même process, une fois sur deux, l'exécution est in ou out**
 
 **Qu'est-il préconisé pour l'entretien de la BDD? Orchestra est-il adapté à des exécutions très nombreuses et rapprochées dans le temps? Ex : Toutes les secondes pendant 2 minutes = 120 lignes en base**
 
