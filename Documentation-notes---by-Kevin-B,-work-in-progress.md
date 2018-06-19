@@ -4,13 +4,26 @@ Liste des points "mystérieux" d'Orchestra qu'il me faut comprendre et plus tard
 `ERROR: insert or update on table "o_process_planification" violates foreign key constraint "fk_prp_pro_o_process"
   Détail : Key (pro_id)=(0) is not present in table "o_process".`
 
+**Signification des paramètres du scheduler et de l'executor de process en mode supervisé (database)** 
+
+`<plugin class="io.vertigo.orchestra.plugins.services.schedule.db.DbProcessSchedulerPlugin">
+				<param name="nodeName" value="node1" />
+				<param name="planningPeriodSeconds" value="2" />
+				<param name="forecastDurationSeconds" value="1200" />
+			</plugin>
+			<plugin class="io.vertigo.orchestra.plugins.services.execution.db.DbProcessExecutorPlugin">
+				<param name="nodeName" value="node1" />
+				<param name="executionPeriodSeconds" value="30" />
+				<param name="workersCount" value="1" />
+			</plugin>`
+
 **Signification des états du scheduler? (avec significations supposées)**
 * Waiting : Programmé, en attente d'exécution
 * Reserved : ? Réservé par un noeud?
-* Triggered : 
-* Misfired
-* Canceled
-* Rescued
+* Triggered : A été passé à la couche d'exécution
+* Misfired : N'a pas pu être exécuté à cause de la période d'exécution ? (exemple : 3 jobs programmés, toutes les 10 secondes. Et une exécution toutes les 30 secondes. Les 2 premiers sont Misfired et le dernier est triggered).
+* Canceled : Annulé avant exécution ?
+* Rescued : ? Sauvé comment, par qui, au prix de son âme ?
 
 A noter que dans le code java, seuls 4 état de planification sont référencés: 
 Waiting, Triggered, Misfired, Rescued. L'état Reserved est utilisé dans une tâche KSP. Canceled lui ne semble pas référencé.
