@@ -31,9 +31,10 @@ Manque : Reserved (utilisé dans ksp) et Canceled
 
 **Pourquoi si j'en crois la supervision en BDD mon process met entre 20 à 30 secondes à s'exécuter ? (l'exécution est instantanée)**
 
-table : o_process_execution
-planningPeriodSeconds (processScheduler) : 2
-executionPeriodSeconds (processExecutor) : 30 
+* table : o_process_execution
+* planningPeriodSeconds (processScheduler) : 2
+* forecastDurationSeconds (processScheduler) : 1200
+* executionPeriodSeconds (processExecutor) : 30 
 
 | pre_id | begin_time | end_time | pro_id | est_cd |
 | --- | --- | --- | --- | --- |
