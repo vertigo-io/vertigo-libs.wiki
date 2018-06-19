@@ -31,8 +31,7 @@ Manque : Reserved (utilisé dans ksp) et Canceled
 
 **Pourquoi si j'en crois la supervision en BDD mon process met entre 20 à 30 secondes à s'exécuter (l'exécution est instantanée)**
 
-| Header 1      |     2 header    |   header 3 |
-| ------------- |: -------------: | ---------: |
-| 1 Online      |        1        |      value |
-| Line 2        |        2        |      value |
-| 3 Online      |        3        |      value |
+| Command | Description |
+| --- | --- |
+| git status | List all new or modified files |
+| git diff | Show file differences that haven't been staged |
