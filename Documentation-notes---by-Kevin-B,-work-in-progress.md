@@ -12,8 +12,8 @@ Liste des points "mystérieux" d'Orchestra qu'il me faut comprendre et plus tard
 * Canceled
 * Rescued
 
-A noter que dans le code, il n'y a que 4 état de planification : 
-Waiting, Triggered, Misfired, Rescued.
+A noter que dans le code java, seuls 4 état de planification sont référencés: 
+Waiting, Triggered, Misfired, Rescued. L'état Reserved est utilisé dans une tâche KSP. Canceled lui ne semble pas référencé.
 
 **Signification des états de l'exécuteur (significations supposées)**
 * Waiting
@@ -26,4 +26,5 @@ Waiting, Triggered, Misfired, Rescued.
 * Aborted
 * Pending
 
-A noter que dans le code, on n'a que 7 état d'exécution : Waiting, Submitted, Running, Done, Error, Aborted, Pending.
+A noter que dans le code java, on n'a que 7 état d'exécution : Waiting, Submitted, Running, Done, Error, Aborted, Pending.
+Manque : Reserved, Canceled
