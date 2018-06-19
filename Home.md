@@ -1,5 +1,5 @@
-Home page wiki Orchestra
+Home page wiki Vertigo Extensions
 
-Summary : 
+Orchestra : 
 
 * [Script to drop Orchestra's Tables Sequences Index](Script-to-drop-Orchestra's-Tables-Sequences-Index)
