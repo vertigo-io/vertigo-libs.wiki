@@ -8,15 +8,15 @@ Liste des points "mystérieux" d'Orchestra qu'il me faut comprendre et plus tard
 
 ```xml
 <plugin class="io.vertigo.orchestra.plugins.services.schedule.db.DbProcessSchedulerPlugin">
-				<param name="nodeName" value="node1" />
-				<param name="planningPeriodSeconds" value="2" />
-				<param name="forecastDurationSeconds" value="1200" />
-			</plugin>
-			<plugin class="io.vertigo.orchestra.plugins.services.execution.db.DbProcessExecutorPlugin">
-				<param name="nodeName" value="node1" />
-				<param name="executionPeriodSeconds" value="30" />
-				<param name="workersCount" value="1" />
-			</plugin>
+   <param name="nodeName" value="node1" />
+   <param name="planningPeriodSeconds" value="2" />
+   <param name="forecastDurationSeconds" value="1200" />
+</plugin>
+<plugin class="io.vertigo.orchestra.plugins.services.execution.db.DbProcessExecutorPlugin">
+   <param name="nodeName" value="node1" />
+   <param name="executionPeriodSeconds" value="30" />
+   <param name="workersCount" value="1" />
+</plugin>
 ```
 
 **Signification des états du scheduler? (avec significations supposées)**
