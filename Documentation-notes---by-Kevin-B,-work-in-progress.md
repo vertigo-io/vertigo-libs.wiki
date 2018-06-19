@@ -29,7 +29,7 @@ Waiting, Triggered, Misfired, Rescued. L'état Reserved est utilisé dans une t�
 A noter que dans le code java, on n'a que 7 état d'exécution : Waiting, Submitted, Running, Done, Error, Aborted, Pending.
 Manque : Reserved (utilisé dans ksp) et Canceled
 
-**Pourquoi si j'en crois la supervision en BDD mon process met entre 20 à 30 secondes à s'exécuter (l'exécution est instantanée)**
+**Pourquoi si j'en crois la supervision en BDD mon process met entre 20 à 30 secondes à s'exécuter ? (l'exécution est instantanée)**
 
 | pre_id | begin_time | end_time | pro_id | est_cd |
 | --- | --- | --- | --- | --- |
