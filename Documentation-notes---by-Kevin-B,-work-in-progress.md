@@ -26,3 +26,4 @@ Waiting, Triggered, Misfired, Rescued.
 * Aborted
 * Pending
 
+A noter que dans le code, on n'a que 7 état d'exécution : Waiting, Submitted, Running, Done, Error, Aborted, Pending.
