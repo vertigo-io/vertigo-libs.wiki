@@ -65,3 +65,5 @@ Manque : Reserved (utilisé dans ksp) et Canceled
 | 1021 | 2018-06-19 14:02:30 | 2018-06-19 14:02:50 | 1000 | DONE
 | 1002 | 2018-06-19 14:02:51 | NULL | 1000 | RUNNING
 
+**Dans la table o_activity_workspace, qu'est-ce que veut dire le booléen "is in/ is out"? Sur un même process, une exécution celui-ci est in, et le reste out**
+
