@@ -6,7 +6,8 @@ Liste des points "mystérieux" d'Orchestra qu'il me faut comprendre et plus tard
 
 **Signification des paramètres du scheduler et de l'executor de process en mode supervisé (database)** 
 
-`<plugin class="io.vertigo.orchestra.plugins.services.schedule.db.DbProcessSchedulerPlugin">
+```xml
+<plugin class="io.vertigo.orchestra.plugins.services.schedule.db.DbProcessSchedulerPlugin">
 				<param name="nodeName" value="node1" />
 				<param name="planningPeriodSeconds" value="2" />
 				<param name="forecastDurationSeconds" value="1200" />
@@ -15,7 +16,8 @@ Liste des points "mystérieux" d'Orchestra qu'il me faut comprendre et plus tard
 				<param name="nodeName" value="node1" />
 				<param name="executionPeriodSeconds" value="30" />
 				<param name="workersCount" value="1" />
-			</plugin>`
+			</plugin>
+```
 
 **Signification des états du scheduler? (avec significations supposées)**
 * Waiting : Programmé, en attente d'exécution
