@@ -3,3 +3,11 @@ Liste des points "mystérieux" d'Orchestra qu'il me faut comprendre et plus tard
 * Pourquoi j'obtiens l'erreur suivante au second démarrage de mon application alors qu'au premier tout semblait bien se passer : 
 `ERROR: insert or update on table "o_process_planification" violates foreign key constraint "fk_prp_pro_o_process"
   Détail : Key (pro_id)=(0) is not present in table "o_process".`
+
+* Signification des états du scheduler?
+Waiting 
+Reserved
+Triffered
+Misfired
+Canceled
+Rescued
