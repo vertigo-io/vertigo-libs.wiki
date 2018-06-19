@@ -6,8 +6,8 @@ Liste des points "mystérieux" d'Orchestra qu'il me faut comprendre et plus tard
 
 **Signification des états du scheduler? (avec significations supposées)**
 * Waiting : Programmé, en attente d'exécution
-* Reserved
-* Triggered
+* Reserved : ? Réservé par un noeud?
+* Triggered : 
 * Misfired
 * Canceled
 * Rescued
