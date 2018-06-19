@@ -8,13 +8,19 @@ Liste des points "mystérieux" d'Orchestra qu'il me faut comprendre et plus tard
 
 ```xml
 <plugin class="io.vertigo.orchestra.plugins.services.schedule.db.DbProcessSchedulerPlugin">
+   <!-- Nom du noeud, supposément unique pour chaque instance? A prévoir dans la toolchain de déploiement?-->
    <param name="nodeName" value="node1" />
+   <!-- Interval de passage du scheduler -->
    <param name="planningPeriodSeconds" value="2" />
+   <!-- Entrée dans la base de processus en avance de xxx secondes -->
    <param name="forecastDurationSeconds" value="1200" />
 </plugin>
 <plugin class="io.vertigo.orchestra.plugins.services.execution.db.DbProcessExecutorPlugin">
+   <!-- Pourquoi un node name potentiellement différent? -->
    <param name="nodeName" value="node1" />
+   <!-- L'interval à laquelle le process d’exécution va passer -->
    <param name="executionPeriodSeconds" value="30" />
+   <!-- Combien de processus peuvent être exécutés en même temps? -->
    <param name="workersCount" value="1" />
 </plugin>
 ```
